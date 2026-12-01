@@ -8,17 +8,20 @@
 
 ---
 
-<div align="center">
+## Selected projects
 
-| Project | Description |
-|---------|-------------|
-| [ft_grandprix](https://github.com/mbdalpha/ft_grandprix.git) | My submission for the Formula Trinity X OpenAI AI GP which got to the finals |
-| [FT-Hardware](https://github.com/FT-Autonomous/FT-Hardware) | Formula Trinity Hardware contributions |
-| [ft_ads](https://github.com/FT-Autonomous/ft_ads) | Formula Trinity AI/ADS interface |
-| [moonlink-pwa](https://github.com/mbdalpha/moonlink-pwa) | PWA that drives a physical MoonBoard LED wall over Web Bluetooth ([live demo](https://mbdalpha.github.io/moonlink-pwa/)), paired with my [moonboard-scraper](https://github.com/mbdalpha/moonboard-scraper) |
-| [lc-compsci](https://github.com/mbdalpha/lc-compsci) | Leaving Cert CS coursework and projects |
+| Project | What I built |
+|---|---|
+| [Paper Feed](https://github.com/mbdalpha/paper-feed) | An e-ink Android reader that ranks research papers on-device, with a self-hosted catalog on NixOS. [Download the APK](https://github.com/mbdalpha/paper-feed/releases/tag/v17). |
+| [Moonlink](https://github.com/mbdalpha/moonlink-pwa) | A web app that lights up holds on a physical MoonBoard over Bluetooth. [Browser demo](https://mbdalpha.github.io/moonlink-pwa/) · [Problem catalog tool](https://github.com/mbdalpha/moonboard-scraper). |
+| [Blackboard MCP](https://github.com/mbdalpha/blackboard-mcp) | A read-only MCP server for searching Blackboard Ultra courses and the text inside their attachments. |
+| [Formula Trinity AI Grand Prix](https://github.com/mbdalpha/ft_grandprix) | My LiDAR/PID racing driver reached the finals of the Formula Trinity × OpenAI AI Grand Prix. |
 
-</div>
+## Other work
+
+- **Formula Trinity Autonomous.** Added [non-blocking serial reads to the steering firmware](https://github.com/FT-Autonomous/FT-Hardware/pull/1).
+- **[paseo2t3](https://github.com/mbdalpha/paseo2t3).** A Rust CLI for moving Paseo, Claude Code, and Codex sessions into T3 Code as resumable threads.
+- **[Blackboard Downloader](https://github.com/mbdalpha/blackboard-downloader).** Added module selection and subfolder downloads.
 
 ---
 
