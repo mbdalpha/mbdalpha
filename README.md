@@ -12,7 +12,7 @@
 
 | Project | What I built |
 |---|---|
-| [Paper Feed](https://github.com/mbdalpha/paper-feed) | An e-ink Android reader that ranks research papers on-device, with a self-hosted catalog on NixOS. [Download the APK](https://github.com/mbdalpha/paper-feed/releases/tag/v17). |
+| [Paper Feed](https://github.com/mbdalpha/paper-feed) | An e-ink Android reader that ranks research papers on-device, with a self-hosted catalog on NixOS. |
 | [Moonlink](https://github.com/mbdalpha/moonlink-pwa) | A web app that lights up holds on a physical MoonBoard over Bluetooth. [Browser demo](https://mbdalpha.github.io/moonlink-pwa/) · [Problem catalog tool](https://github.com/mbdalpha/moonboard-scraper). |
 | [Blackboard MCP](https://github.com/mbdalpha/blackboard-mcp) | A read-only MCP server for searching Blackboard Ultra courses and the text inside their attachments. |
 | [Formula Trinity AI Grand Prix](https://github.com/mbdalpha/ft_grandprix) | My LiDAR/PID racing driver reached the finals of the Formula Trinity × OpenAI AI Grand Prix. |
