@@ -19,9 +19,9 @@
 
 ## Other work
 
-- **Formula Trinity Autonomous.** Added [non-blocking serial reads to the steering firmware](https://github.com/FT-Autonomous/FT-Hardware/pull/1) and wrote an [interface overview](https://github.com/FT-Autonomous/ft_docs_2.0/pull/25).
+- **Formula Trinity Autonomous.** Added [non-blocking serial reads to the steering firmware](https://github.com/FT-Autonomous/FT-Hardware/pull/1).
 - **[paseo2t3](https://github.com/mbdalpha/paseo2t3).** A Rust CLI for moving Paseo, Claude Code, and Codex sessions into T3 Code as resumable threads.
-- **Blackboard Downloader.** Added [module selection and subfolder downloads](https://github.com/boranxiang/blackboard-downloader/pull/1) upstream.
+- **[Blackboard Downloader](https://github.com/mbdalpha/blackboard-downloader).** Added module selection and subfolder downloads.
 
 ---
 
